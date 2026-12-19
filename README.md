@@ -8,7 +8,7 @@ This project uses a spatial Random Forest predictive modeling workflow in **ArcG
 ## Methodology & Spatial Workflow
 * **Spatial Aggregation:** Generated a regular hexagon tessellation across the Tampa study area to standardize spatial units and minimize boundary bias.
 * **Predictor Variable Engineering:** Extracted and summarized multi-source environmental and built-environment variables per hexagon using zonal statistics, Euclidean distance, and spatial joins:
-  * **Meteorological & Storm Factors:** FEMA hurricane wind gust interpolations (`70–80 MPH` contours) and Euclidean distance to Hurricane Irma's storm track.
+  * **Meteorological & Storm Factors:** FEMA hurricane wind gust interpolations (**70–80 MPH** contours) and Euclidean distance to Hurricane Irma's storm track.
   * **Urban Form & Canopy:** Building footprints, impervious surface percentages, and 30m C-CAP dasymetric urban tree canopy layers.
   * **Edaphic Factors:** USDA SSURGO soil drainage and root-zone characteristics.
 * **Spatial Autocorrelation & Hot Spot Analysis:** Evaluated spatial clustering and model residuals using **Global Moran's I** and **Getis-Ord Gi\*** hot spot analysis to verify statistically significant damage clusters.
@@ -44,4 +44,4 @@ This project uses a spatial Random Forest predictive modeling workflow in **ArcG
 ---
 
 ## Tools & Skills Applied
-`ArcGIS Pro` • `Random Forest Modeling` • `Getis-Ord Gi* Hot Spot Analysis` • `Global Moran's I` • `Hexagon Tessellation` • `Dasymetric Mapping` • `Zonal Statistics` • `Cartography & Geovisualization`
+**ArcGIS Pro** • **Random Forest Modeling** • **Getis-Ord Gi Hot Spot Analysis** • **Global Moran's I** • **Hexagon Tessellation** • **Dasymetric Mapping** • **Zonal Statistics** • **Cartography & Geovisualization**
